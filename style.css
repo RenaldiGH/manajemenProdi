@@ -1,0 +1,341 @@
+body {
+    font-family:"Segoe UI", Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+.navbar {
+    background-color: #1f4e79;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+}
+.menu-icon a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+.navbar-nav {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+.navbar-nav li {
+    margin-left: 20px;      
+}
+.navbar-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.navbar-nav a:hover {
+    text-decoration: underline;
+}
+.logout a {
+    font-weight: bold;
+}
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.login-box {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Efek bayangan biar modern */
+    width: 100%;
+    max-width: 400px;  
+    text-align: center;
+}
+.login-box h1 {
+    margin-bottom: 30px;
+    color: #1f4e79;
+}
+
+.login-box h2 {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.input-group {
+    margin-bottom: 20px;
+    text-align: center; 
+}
+
+.side-nav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #163d5c;
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+}
+.side-nav a {
+    padding: 12px 25px;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    display: block;
+}
+.side-nav a:hover {
+    background-color: #285b86;
+}
+.btn-close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 30px;
+}
+.container {
+    width : 1000px;
+    max-width: 95%;
+    margin: 40px auto;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding : 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.container h2 {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+.container p {
+    text-align: center;
+}
+hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin-bottom: 30px;
+}
+.submit {
+    width: 50%;
+    padding: 10px;
+    background-color: #1f4e79;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+.submit:hover {
+    background-color: #163d5c;
+}
+.tambah {
+    display: inline-block;
+    background-color: #4caf50;
+    border: none;
+    color: white;
+    padding: 10px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+.tambah:hover {
+    background-color: #3f9442;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+}
+th {
+    background-color: #1f4e79;
+    color: white;
+}
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+tr:hover {
+    background-color: #e8f1ff;
+}
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+th:last-child,
+td:last-child {
+    width: 150px;
+}
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.btn-edit,
+.btn-delete {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 140px;
+    padding: 10px 0;
+    text-decoration: none;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    border: none;
+    cursor: pointer;
+    box-sizing: border-box;
+    border-radius: 8px;
+    width: 50%;
+}
+.btn-edit {
+    background-color: #f3f021;
+}   
+.btn-edit:hover {
+    background-color: #726103;
+}
+.btn-delete {
+    background-color: #ff1100;
+}
+.btn-delete:hover {
+    background-color: #750404;
+}
+
+td img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    column-gap: 10px;
+}
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    text-align: left;
+}
+.form-container {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #f4f4f4;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);    text-align: center;}
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+.form-group input[type="text"],
+.form-group select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.radio-group {
+  display: flex;
+  gap: 20px;
+}
+
+.search-form {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 12px;
+}
+.search-form input[type="text"] {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+.search-btn {
+    background: #ffffff;
+    border: 1px solid #ccc;
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+}
+.search-btn:hover {
+    background: #f0f0f0;
+}
+.search-btn:focus {
+    outline: 2px solid #1f4e79;
+}
+
+
+.file-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.file-upload-section {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+.current-photo-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 100px;
+}
+.no-photo-placeholder {
+  font-size: 14px;
+  color: #999;
+  font-style: italic;
+  text-align: center;
+  padding: 40px 30px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  border: 2px dashed #ddd;
+}
+.file-input-wrapper input[type="file"] {
+  display: none;
+}
+.file-input-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+.file-icon {
+  font-size: 32px;
+  display: inline-flex;
+  align-items: center;
+}
+.file-text {
+  font-size: 14px;
+  color: #1f4e79;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+.file-input-label:hover .file-text {
+  color: #163d5c;
+}
+.file-input-wrapper input[type="file"]:focus + .file-input-label {
+  outline: 2px solid #1f4e79;
+  outline-offset: 2px;
+}
+.foto-preview {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 2px solid #1f4e79;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
